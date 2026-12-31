@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">San Chain Oo POS</string>
+    <string name="setup_hint">ဆိုင်ကွန်ပျူတာနဲ့ Wi-Fi တူတူချိတ်ပြီး ဖုန်းကနေ အရောင်းပြုလုပ်နိုင်ပါတယ်။</string>
+    <string name="code_label">ပင်မကွန်ပျူတာမှာ ပြထားတဲ့ ချိတ်ဆက်ကုဒ်</string>
+    <string name="code_hint">ဥပမာ 192.168.1.5-12345678</string>
+    <string name="connect">ချိတ်ဆက်မယ်</string>
+    <string name="checking">ချိတ်ဆက်နေပါတယ်…</string>
+    <string name="need_code">ချိတ်ဆက်ကုဒ် ထည့်ပါ</string>
+    <string name="bad_code">ကုဒ် မမှန်ပါ။ ဥပမာ 192.168.1.5-12345678 ပုံစံ ထည့်ပါ။</string>
+    <string name="wrong_key">ချိတ်ဆက်ကုဒ် မမှန်ပါ။ ပင်မကွန်ပျူတာမှာ ပြန်ကြည့်ပါ။</string>
+    <string name="no_server">ချိတ်မရပါ။ ပင်မကွန်ပျူတာ ဖွင့်ထားလား၊ ဖုန်းနဲ့ Wi-Fi တူလား စစ်ပါ။</string>
+    <string name="server_problem">ပင်မကွန်ပျူတာက ပြန်မဖြေပါ။ ခဏနေပြီး ပြန်ကြိုးစားပါ။</string>
+    <string name="load_failed">စာမျက်နှာ မဖွင့်နိုင်ပါ။ ပြန်ကြိုးစားပါ။</string>
+    <string name="connected">ပင်မကွန်ပျူတာနဲ့ ချိတ်ထားသည်</string>
+    <string name="reload">ပြန်ဖွင့်</string>
+    <string name="change">ပြောင်းမယ်</string>
+    <string name="leave">အက်ပ်မှ ထွက်မလား?</string>
+    <string name="leave_yes">ထွက်မယ်</string>
+    <string name="stay">မထွက်ပါ</string>
+    <string name="setup_help">ပင်မကွန်ပျူတာမှာ “ပင်မကွန်ပျူတာ” ကို ရွေးထားရင် ချိတ်ဆက်ကုဒ်ကို ပြထားပါတယ်။ အဲဒီကုဒ်ကို ဒီမှာ ထည့်ပါ။ ပင်မကွန်ပျူတာ ပိတ်ထားရင် ဖုန်းက အရောင်းမလုပ်နိုင်ပါ။</string>
+</resources>
